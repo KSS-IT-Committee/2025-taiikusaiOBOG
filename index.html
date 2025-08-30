@@ -1,60 +1,245 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>体育祭</title>
+    <title>2025年度 体育祭 OBOG観覧抽選</title>
+    <style>
+        /* ====== ベースCSS ====== */
+        :root {
+            --bg: #ffffff;
+            --fg: #111827;
+            --muted: #6b7280;
+            --brand: #2563eb;
+            --border: #e5e7eb;
+            --radius: 14px;
+            --lh: 1.9;
+            --maxw: 72ch;
+        }
+
+        body {
+            margin: 0 auto;
+            max-width: 680px;
+            color: var(--fg);
+            background: var(--bg);
+            font-family: "Noto Sans JP", system-ui, sans-serif;
+            line-height: var(--lh);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            padding: 1.5rem;
+
+        }
+
+        h1,
+        h2 {
+            line-height: 1.4;
+            margin: 1.5rem 0 1rem;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 0.8rem 0;
+        }
+
+        ul {
+            margin: 0.8rem 0 1.2rem;
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin: 0.4rem 0;
+        }
+
+        .schedule {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1rem 1rem;
+            margin: 1rem auto;
+            max-width: 520px;
+            background: #f9fafb;
+
+        }
+
+        .schedule ul {
+            margin-left: 20px;
+        }
+
+        .note {
+            border-left: 4px solid var(--brand);
+            padding: 0.8rem 1rem;
+            background: #f3f6fd;
+            margin: 1rem 0;
+        }
+
+        /* ====== リンクスタイル ====== */
+        /* ====== おしゃれリンクスタイル ====== */
+        a {
+            position: relative;
+            color: var(--brand);
+            font-weight: 600;
+            text-decoration: none;
+            /* 下線を消す */
+            transition: color 0.3s;
+        }
+
+        /* a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, var(--brand), #60a5fa);
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.3s ease;
+        } */
+
+        a:hover {
+            /* color: #1e40af; */
+            text-decoration: underline;
+        }
+
+
+
+        /* ====== ボタン風リンク ====== */
+        /* ====== ボタン風リンク（シンプル青） ====== */
+        .button-link {
+            display: inline-block;
+            padding: 0.6em 1.2em;
+            background-color: #2563eb;
+            /* シンプルな青 */
+            color: #ffffff;
+            /* 白文字 */
+            font-weight: 700;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .button-link:hover {
+            background-color: #1e40af;
+            /* ホバーで少し濃い青 */
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+            text-decoration: none;
+        }
+
+        .school-name {
+            text-align: center;
+        }
+
+        .button-container {
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* h1 {
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+        } */
+    </style>
 </head>
 
 <body>
-    <h1>2025年度体育祭 OBOGの観覧抽選について</h1>
-    <p>2025年度の体育祭では、OBOGの皆様を対象とした観覧抽選を実施いたします。詳細は以下の通りです。</p>
+    <h1>2025年度 体育祭 OBOG観覧抽選について</h1>
+    <!-- <p class="school-name">東京都立小石川中等教育学校</p> -->
+    <p>2025年度の体育祭では、OBOGの皆さまを対象とした観覧抽選を行います。<br>詳細は以下の通りです。</p>
+
     <h2>今年の体育祭について</h2>
-    <p>今年度の体育祭は、学校ではなく外部の体育館を仮て行います。</p>
-    <p>場所: 駒沢体育館</p>
-    <p>日時: 9月8日</p>
+    <p>今年度の体育祭は、学校ではなく外部の体育館を借りて行います。</p>
+    <p><b>場所：</b><a href="https://www.tef.or.jp/kopgp/gym/index.html" target="_blank">駒沢オリンピック公園総合運動場 体育館</a>
+        <br>
+        <b>日時：</b>9月8日 9:40～16:00 <br>
+        <b>テーマ：</b>「巻き起こせ、変革。」
+    </p>
+
     <h2>観覧抽選について</h2>
-    <p>OBOGの方向けに、以下の4枠に分けて21席ずつ観覧席をご用意しております。</p>
-    <p>A枠（10:00〜11:05）
-        1.ハリケーン（1）
-        2.学年リレー（3）
-        3.デカパン競争（2）
-        4.学年リレー（5）
-        5.筏流し（3）
+    <p>OBOGの方向けに、以下の4枠に分けて21席ずつ観覧席をご用意しています。</p>
 
-        B枠（11:05〜12:05）
-        6.学年リレー（6）
-        7.ローハイド（4）
-        8.小ムカデ（5）
-        9.部活動対抗リレー
+    <div class="schedule">
+        <h3>A枠（10:00〜11:05）</h3>
+        <ul>
+            <li>ハリケーン（1年）</li>
+            <li>学年リレー（3年）</li>
+            <li>デカパン競争（2年）</li>
+            <li>学年リレー（5年）</li>
+            <li>筏流し（3年）</li>
+        </ul>
 
-        C枠（12:50〜14:00）
-        10.応援ダンス
-        11.学年リレー（1）
-        12.学年リレー（2）
-        13.棒引き女子（6）
-        14.棒引き男子（6）
-        15.学年リレー（4）
+        <h3>B枠（11:05〜12:05）</h3>
+        <ul>
+            <li>学年リレー（6年）</li>
+            <li>ローハイド（4年）</li>
+            <li>小ムカデ（5年）</li>
+            <li>部活動対抗リレー</li>
+        </ul>
 
-        D枠（14:00〜15:20）
-        16.前期大縄（前期生）
-        17.騎馬戦女子（後期選抜女子）
-        18.騎馬戦男子（後期選抜男子）
-        19.色別リレー（全学年選抜）</p>
-    <p>観覧希望の方は以下のフォームからお申し込みください。申し込み期限は9/4 23:59までとなっております。</p>
-    <p>申し込みが完了すると、【抽選番号】と【受付番号】の2種類の番号が表示されます。</p>
+        <h3>C枠（12:50〜14:00）</h3>
+        <ul>
+            <li>応援ダンス</li>
+            <li>学年リレー（1年）</li>
+            <li>学年リレー（2年）</li>
+            <li>棒引き女子（6年）</li>
+            <li>棒引き男子（6年）</li>
+            <li>学年リレー（4年）</li>
+        </ul>
+
+        <h3>D枠（14:00〜15:20）</h3>
+        <ul>
+            <li>前期大縄（前期生）</li>
+            <li>騎馬戦女子（後期選抜女子）</li>
+            <li>騎馬戦男子（後期選抜男子）</li>
+            <li>色別リレー（全学年選抜）</li>
+        </ul>
+    </div>
+
+    <p>観覧を希望される方は、以下のフォームからお申し込みください。<br>申し込み期限は <b>9月4日 23:59</b> までです。</p>
+    <!-- ボタンを中央寄せ -->
+    <div class="button-container">
+        <a href="https://logoform.jp/f/YwmaT" class="button-link" target="_blank">申し込みフォーム</a>
+    </div>
+
+    <p>申し込み完了後、【抽選番号】と【受付番号】の2種類の番号が表示されます。</p>
+
     <ul>
-        <li>
-            <b>受付番号</b>：10桁の番号。当日、受付の際の本人確認に使用します。
-        </li>
-        <li>
-            <b>抽選番号</b>：4桁の番号。当選発表ではこちらの番号を発表します。
-        </li>
+        <li><b>抽選番号：</b>4桁の番号。当選発表ではこちらの番号を使用します。</li>
+        <li><b>受付番号：</b>10桁の番号。当日、受付での本人確認に使用します。</li>
     </ul>
-    <p>抽選結果は、9/5にこちらのページで発表予定です。各枠ごとに当選した【抽選番号】を発表します。</p>
-    <p>当選された方は、当日受付にて【受付番号】を提示してください。</p>
-    <p>申し込みが少なかった場合は、複数の枠が当選する可能性があります。</p>
+
+    <p>
+        抽選結果は <b>9月5日</b> にこちらのページで発表予定です。各枠ごとに、当選者の【抽選番号】を公開します。
+    </p>
+
+    <p>当選された方は、指定の時間に会場にお越しいただき、受付にて【受付番号】を提示してください。</p>
+    <p>なお、申し込みが少なかった場合、複数の枠に当選する可能性がございます。</p>
+    <footer>
+        <p>© 2025 東京都立小石川中等教育学校 体育委員会 IT委員会</p>
+    </footer>
 </body>
 
 </html>
